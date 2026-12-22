@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agentezap-whatsapp-marketplace",
+  "version": "1.1.1",
+  "description": "Plugin oficial do AgenteZap para conectar WhatsApp no Claude via MCP com conversas, envios, CRM, follow-up, agenda, Delivery e 6 Skills.",
+  "owner": {
+    "name": "AgenteZap",
+    "email": "suporte@agentezap.online"
+  },
+  "plugins": [
+    {
+      "name": "agentezap-whatsapp",
+      "displayName": "AgenteZap — WhatsApp MCP + Skills",
+      "description": "Conecte seu WhatsApp no Claude via MCP (conversas, envios, CRM, follow-up, agenda, Delivery e documentos) com 6 Skills prontas.",
+      "author": {
+        "name": "AgenteZap"
+      },
+      "category": "productivity",
+      "source": "./"
+    }
+  ]
+}

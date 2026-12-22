@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agentezap": {
+      "type": "http",
+      "url": "https://agentezap.online/mcp"
+    }
+  }
+}
