@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "online.agentezap/whatsapp-mcp",
-  "title": "AgenteZap — WhatsApp, CRM, Calibração e Skills",
-  "description": "Remote MCP server for AgenteZap WhatsApp AI, CRM, documents, agenda, delivery & prompt calibration.",
+  "title": "AgenteZap — IA de Atendimento no WhatsApp, CRM, Relatórios e Calibração",
+  "description": "IA de Atendimento no WhatsApp via MCP: relatórios, CRM, documentos, agenda e calibração IA vs IA.",
   "repository": {
     "url": "https://github.com/heroncosmo/agentezap-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://agentezap.online/mcp-whatsapp",
   "remotes": [
     {
