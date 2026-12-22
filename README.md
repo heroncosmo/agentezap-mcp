@@ -1,4 +1,4 @@
-# AgenteZap — WhatsApp MCP Server, Claude Plugin & Agent Skills
+# WhatsApp MCP — Atendimento, Follow-up, CRM e Agenda (AgenteZap)
 
 Conecte seu **WhatsApp** direto no **Claude, ChatGPT, Gemini, Hermes Agent, OpenClaw, Cursor, VS Code** ou no seu próprio sistema — **sem VPS, sem API Key à parte e sem servidor para manter**, usando ou não a **IA de Atendimento no WhatsApp** do AgenteZap.
 

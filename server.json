@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "online.agentezap/whatsapp-mcp",
-  "title": "AgenteZap — IA de Atendimento no WhatsApp, CRM, Follow-up e Agenda",
-  "description": "IA de Atendimento no WhatsApp via MCP: conversas, CRM, follow-up, agenda, documentos e relatórios.",
+  "title": "WhatsApp MCP — Atendimento, Follow-up, CRM e Agenda (AgenteZap)",
+  "description": "Conecte seu WhatsApp via MCP (Claude, ChatGPT, Gemini): conversas, envios, CRM, follow-up e agenda.",
   "repository": {
     "url": "https://github.com/heroncosmo/agentezap-mcp",
     "source": "github"
   },
-  "version": "1.1.1",
+  "version": "1.1.2",
   "websiteUrl": "https://agentezap.online/mcp-whatsapp",
   "remotes": [
     {

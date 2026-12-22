@@ -1,8 +1,8 @@
 {
-  "name": "agentezap-whatsapp",
-  "displayName": "AgenteZap — WhatsApp MCP + Skills",
-  "version": "1.1.1",
-  "description": "Conecte seu WhatsApp no Claude via MCP (conversas, envios, CRM, follow-up, agenda, Delivery e documentos) com 6 Skills prontas.",
+  "name": "whatsapp-mcp-agentezap",
+  "displayName": "WhatsApp MCP — Atendimento, Follow-up, CRM e Agenda (AgenteZap)",
+  "version": "1.1.2",
+  "description": "Conecte seu WhatsApp no Claude via MCP (conversas, envios, CRM, follow-up, agenda, Delivery e documentos) com Skills prontas.",
   "author": {
     "name": "AgenteZap",
     "url": "https://agentezap.online"
@@ -12,6 +12,7 @@
   "license": "MIT",
   "keywords": [
     "whatsapp",
+    "whatsapp-mcp",
     "atendimento-whatsapp",
     "ia-atendimento-whatsapp",
     "crm",
