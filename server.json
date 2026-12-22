@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.heroncosmo/agentezap-mcp",
   "title": "AgenteZap — WhatsApp, CRM, Calibração e Skills",
-  "description": "Remote MCP server for AgenteZap WhatsApp AI, CRM/Kanban, document/media retrieval, agenda, delivery, prompt calibration with version rollback, and agent-vs-client testing. Supports OAuth 2.1 + PKCE and scoped account API keys.",
+  "description": "Remote MCP server for AgenteZap WhatsApp AI, CRM, documents, agenda, delivery & prompt calibration.",
   "repository": {
     "url": "https://github.com/heroncosmo/agentezap-mcp",
     "source": "github"
