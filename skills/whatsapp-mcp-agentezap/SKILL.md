@@ -9,15 +9,22 @@ homepage: "https://agentezap.online/mcp-whatsapp"
 
 Use esta Skill principal para operar seu **WhatsApp via MCP remoto (`https://agentezap.online/mcp`)** direto no **OpenClaw, Hermes Agent, Claude, ChatGPT, Gemini, Cursor ou VS Code** — mesmo com a IA automática do AgenteZap desligada (ou combinada com IA 24h, CRM, Follow-up e Agenda).
 
+## Ainda não tem conta? Comece grátis em 1 minuto
+
+- **Criar conta grátis (3 dias · 6 msgs/dia · sem cartão) ou assinar ilimitado (R$ 49,99/mês sem VPS):** `https://agentezap.online/pt-br/configurar-mcp`
+- **Página oficial e documentação:** `https://agentezap.online/mcp-whatsapp`
+
 ## Conexão rápida
 
 - **Endpoint MCP (Streamable HTTP):** `https://agentezap.online/mcp`
 - **OAuth 2.1 (Claude.ai / ChatGPT):** cole `https://agentezap.online/mcp` nos Conectores e autorize sua conta AgenteZap.
-- **Chave da conta (OpenClaw / Hermes / Gemini / Cursor):** gere sua chave `azmcp_...` em `https://agentezap.online/mcp` e configure o header `Authorization: Bearer SUA_CHAVE`.
+- **Chave da conta (OpenClaw / Hermes / Gemini / Cursor / Sistema Próprio):** gere sua chave `azmcp_...` em `https://agentezap.online/pt-br/configurar-mcp` e configure o header `Authorization: Bearer SUA_CHAVE`.
 
 ## Fluxo recomendado de uso
 
-1. **Ver canais e saúde do WhatsApp:** chame `list_connections` e `audit_whatsapp_ai_health`.
+1. **Ver canais e conectar WhatsApp remotamente (QR Code ou Código de 8 letras):**
+   - Chame `list_connections` e `audit_whatsapp_ai_health`.
+   - Se o WhatsApp estiver desconectado, chame `get_whatsapp_qr_code` (retorna o QR Code da instância) ou `request_whatsapp_pairing_code` (gera o código de 8 letras para parear pelo telefone sem câmera).
 2. **Relatório executivo e vendas paradas:** chame `get_whatsapp_executive_report` e `analyze_lost_and_stalled_leads`.
 3. **Buscar cliente e ler conversa:** use `find_customer_by_name_or_phone` e `get_conversation_messages`.
 4. **Baixar PDFs, comprovantes e fotos:** use `list_conversation_media` e `get_media_download_url`.
