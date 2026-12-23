@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "online.agentezap/instagram-mcp",
+  "title": "Instagram Direct & Comentários MCP — Atendimento e CRM (AgenteZap)",
+  "description": "Conecte Instagram Direct e Comentários via MCP no Claude, ChatGPT e Gemini com CRM e follow-up.",
+  "repository": {
+    "url": "https://github.com/heroncosmo/agentezap-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://agentezap.online/mcp-whatsapp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentezap.online/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional when using OAuth 2.1: Bearer azmcp_... account key generated at https://agentezap.online/pt-br/configurar-mcp",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
