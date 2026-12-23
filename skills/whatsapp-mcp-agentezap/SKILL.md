@@ -16,8 +16,11 @@ Você pode conectar **sem pedir e-mail e sem sair do chat**:
 2. Chame `POST https://agentezap.online/api/mcp/quick-start` com `{ "phoneNumber": "55..." }`.
 3. **Se for usuário novo (`status: "created"`):** a resposta já devolve a **chave `mcpApiKey` (`azmcp_...`)** e o **código de 8 letras (`pairingCode`)** para o usuário digitar no WhatsApp do celular e começar o teste grátis de **3 dias (6 msgs/dia, sem cartão)** na hora!
 4. **Se já for cliente AgenteZap (`status: "verification_required"`):** enviamos automaticamente um **código de 6 dígitos no WhatsApp do cliente**. Peça o código ao usuário e chame `POST https://agentezap.online/api/mcp/quick-start/verify` com `{ "challengeId": "...", "code": "123456" }` para aprovar e liberar a chave `mcpApiKey` na hora!
-5. Quando quiser assinar o plano ilimitado (a partir de **R$ 49,99/mês sem VPS**), envie o link direto: `https://agentezap.online/plans`.
-6. Se preferir pela web (sem configurar IA): `https://agentezap.online/pt-br/configurar-mcp`.
+5. **Assinar o plano ilimitado direto no chat (Pix oficial ou Cartão Stripe):**
+   - Sempre que o usuário estiver no teste grátis (`_upgradeOffer`) ou quiser liberar uso ilimitado (a partir de **R$ 49,99/mês sem VPS**), chame a ferramenta `get_subscription_checkout`:
+     - Com `paymentMethod: "pix"` → gera e exibe o **código Pix Copia e Cola oficial** do nosso sistema na hora.
+     - Com `paymentMethod: "card"` → gera o **link seguro do Stripe** para pagar no cartão com liberação imediata.
+6. Se preferir pela web: `https://agentezap.online/pt-br/configurar-mcp` ou `https://agentezap.online/plans`.
 
 ## Conexão rápida
 
