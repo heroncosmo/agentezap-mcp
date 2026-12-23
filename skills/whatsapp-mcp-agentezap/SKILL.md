@@ -22,9 +22,10 @@ Use esta Skill principal para operar seu **WhatsApp via MCP remoto (`https://age
 
 ## Fluxo recomendado de uso
 
-1. **Ver canais e conectar WhatsApp remotamente (QR Code ou Código de 8 letras):**
+1. **Ver canais e conectar WhatsApp, API Oficial (Coexistência), Instagram Direct ou Facebook Messenger:**
    - Chame `list_connections` e `audit_whatsapp_ai_health`.
-   - Se o WhatsApp estiver desconectado, chame `get_whatsapp_qr_code` (retorna o QR Code da instância) ou `request_whatsapp_pairing_code` (gera o código de 8 letras para parear pelo telefone sem câmera).
+   - Para WhatsApp via QR/código: chame `get_whatsapp_qr_code` (retorna o QR Code da instância) ou `request_whatsapp_pairing_code` (gera o código de 8 letras para parear pelo telefone sem câmera).
+   - Para **WhatsApp API Oficial Meta (Coexistência)** ou **Instagram Direct + Facebook Messenger**: chame `get_official_channel_connect_links` para obter o status e os links oficiais de autorização da Meta.
 2. **Relatório executivo e vendas paradas:** chame `get_whatsapp_executive_report` e `analyze_lost_and_stalled_leads`.
 3. **Buscar cliente e ler conversa:** use `find_customer_by_name_or_phone` e `get_conversation_messages`.
 4. **Baixar PDFs, comprovantes e fotos:** use `list_conversation_media` e `get_media_download_url`.
