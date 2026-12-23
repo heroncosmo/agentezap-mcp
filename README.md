@@ -1,5 +1,7 @@
 # WhatsApp MCP — Atendimento, Follow-up, CRM e Agenda (AgenteZap)
 
+[![AgenteZap MCP connector](https://glama.ai/mcp/connectors/online.agentezap/whatsapp-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/online.agentezap/whatsapp-mcp)
+
 Conecte seu **WhatsApp** direto no **Claude, ChatGPT, Gemini, Hermes Agent, OpenClaw, Cursor, VS Code** ou no seu próprio sistema — **sem VPS, sem API Key à parte e sem servidor para manter**, usando ou não a **IA de Atendimento no WhatsApp** do AgenteZap.
 
 Official remote **Model Context Protocol (MCP)** server, **Claude Plugin (`.claude-plugin`)**, and **6 Agent Skills (`SKILL.md`)** for **AgenteZap WhatsApp (Atendimento WhatsApp, Follow-up, CRM, Agenda & Delivery)**.
