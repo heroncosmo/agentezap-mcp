@@ -1,7 +1,7 @@
 ---
 name: agentezap-revenda-multi-empresa
 description: Visão consolidada e acompanhamento de contas de clientes para agências e revendedores White Label no AgenteZap.
-version: "1.0.0"
+version: "1.0.3"
 homepage: "https://agentezap.online/mcp-whatsapp"
 ---
 
@@ -11,12 +11,14 @@ Use esta Skill quando uma agência ou revendedor White Label quiser acompanhar t
 
 ## Passo a passo
 
-1. Chame `list_reseller_clients` para listar as contas vinculadas à revenda.
-2. Para clientes em atenção (status pendente/suspenso ou canal desconectado), chame `get_reseller_client_overview`.
-3. Monte um relatório executivo ordenado por prioridade:
-   - Clientes com canal desconectado (risco imediato de churn).
-   - Clientes ativos com alto volume de atendimentos.
-   - Clientes com baixo uso ou sem configuração recente (oportunidade de sucesso do cliente).
+1. **Listar e monitorar clientes:** chame `list_reseller_clients` e `get_reseller_client_overview` para identificar canais desconectados, queda de atendimento ou oportunidades de melhoria.
+2. **Diagnosticar conversas reais do cliente:** use `reseller_list_client_conversations` e `reseller_get_client_conversation_messages` passando o `clientUserId` do cliente da revenda.
+3. **Calibrar prompt do cliente com segurança (trava obrigatória de teste):**
+   - Leia o prompt atual e versões com `reseller_get_client_agent_config`.
+   - **OBRIGATÓRIO testar antes de salvar:** rode `reseller_simulate_client_reply` (1 turno rápido) ou `reseller_start_client_ai_vs_ai_test` (teste completo IA Cliente vs IA Agente, consultando `get_mcp_job_status`) passando o novo rascunho em `overridePrompt`.
+   - Após validar, salve com backup automático via `reseller_save_client_prompt_version`.
+   - Se precisar voltar atrás em 1 segundo, use `reseller_restore_client_prompt_version`.
+4. Monte relatórios executivos ordenados por prioridade (canais desconectados primeiro, depois ajustes de atendimento).
 
 ## Sigilo comercial
 
