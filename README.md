@@ -27,6 +27,21 @@ Official remote **Model Context Protocol (MCP)** server, **Claude Plugin (`.clau
 - **Documentos e mídias por cliente:** lista e baixa PDFs, fotos, comprovantes e áudios recebidos no WhatsApp organizados por pasta.
 - **CRM/Kanban, Follow-up automático, Agenda, Delivery 3.0, Testes IA vs IA e Revenda Multi-Empresa.**
 
+## Instalar no Gemini CLI / Google Antigravity em 1 comando
+
+```bash
+gemini extensions install https://github.com/heroncosmo/agentezap-mcp
+```
+
+## Instalar no OpenClaw / Hermes Agent (ClawHub)
+
+```bash
+clawhub install whatsapp-mcp-agentezap
+# ou no Hermes Agent:
+hermes mcp add agentezap --url https://agentezap.online/mcp
+hermes skills install whatsapp-mcp-agentezap
+```
+
 ## Supported AI Clients
 
 - **Claude** (Claude.ai Plugin/Marketplace/OAuth 2.1, Claude Desktop, Claude Code)
