@@ -9,14 +9,15 @@ homepage: "https://agentezap.online/mcp-whatsapp"
 
 Use esta Skill principal para operar seu **WhatsApp via MCP remoto (`https://agentezap.online/mcp`)** direto no **OpenClaw, Hermes Agent, Claude, ChatGPT, Gemini, Cursor ou VS Code** — mesmo com a IA automática do AgenteZap desligada (ou combinada com IA 24h, CRM, Follow-up e Agenda).
 
-## Ainda não tem conta? Comece grátis direto por aqui (3 dias · 6 msgs/dia)
+## Ainda não tem conta ou já é cliente? Comece direto por aqui (só o WhatsApp com DDD!)
 
-Se o usuário ainda não tiver conta no AgenteZap, você pode resolver tudo **sem ele sair do chat**:
-1. Peça apenas o **e-mail** e o **WhatsApp com DDD** (ex.: `5511999999999`).
-2. Chame `POST https://agentezap.online/api/mcp/quick-start` com `{ "email": "...", "phoneNumber": "55..." }`.
-3. A resposta já devolve a **chave `mcpApiKey` (`azmcp_...`)** e o **código de 8 letras (`pairingCode`)** para o usuário digitar no WhatsApp do celular e começar o teste grátis de **3 dias (6 msgs/dia, sem cartão)** na hora!
-4. Quando o usuário quiser assinar o plano ilimitado (a partir de **R$ 49,99/mês sem VPS**), envie o link direto: `https://agentezap.online/plans`.
-5. Se preferir criar pela web sem configurar IA: `https://agentezap.online/pt-br/configurar-mcp`.
+Você pode conectar **sem pedir e-mail e sem sair do chat**:
+1. Peça apenas o **número do WhatsApp com DDD** (ex.: `5511999999999`).
+2. Chame `POST https://agentezap.online/api/mcp/quick-start` com `{ "phoneNumber": "55..." }`.
+3. **Se for usuário novo (`status: "created"`):** a resposta já devolve a **chave `mcpApiKey` (`azmcp_...`)** e o **código de 8 letras (`pairingCode`)** para o usuário digitar no WhatsApp do celular e começar o teste grátis de **3 dias (6 msgs/dia, sem cartão)** na hora!
+4. **Se já for cliente AgenteZap (`status: "verification_required"`):** enviamos automaticamente um **código de 6 dígitos no WhatsApp do cliente**. Peça o código ao usuário e chame `POST https://agentezap.online/api/mcp/quick-start/verify` com `{ "challengeId": "...", "code": "123456" }` para aprovar e liberar a chave `mcpApiKey` na hora!
+5. Quando quiser assinar o plano ilimitado (a partir de **R$ 49,99/mês sem VPS**), envie o link direto: `https://agentezap.online/plans`.
+6. Se preferir pela web (sem configurar IA): `https://agentezap.online/pt-br/configurar-mcp`.
 
 ## Conexão rápida
 
