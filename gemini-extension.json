@@ -1,0 +1,21 @@
+{
+  "name": "agentezap-mcp",
+  "version": "1.1.2",
+  "description": "WhatsApp MCP — Conecte seu WhatsApp ao Gemini CLI e Antigravity (conversas, envios, CRM, follow-up, agenda, Delivery e documentos sem VPS).",
+  "mcpServers": {
+    "agentezap": {
+      "httpUrl": "https://agentezap.online/mcp",
+      "headers": {
+        "Authorization": "Bearer ${AGENTEZAP_MCP_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "AgenteZap MCP Key",
+      "description": "Chave da conta MCP (azmcp_...) gerada em https://agentezap.online/mcp",
+      "envVar": "AGENTEZAP_MCP_KEY"
+    }
+  ],
+  "contextFileName": "GEMINI.md"
+}
