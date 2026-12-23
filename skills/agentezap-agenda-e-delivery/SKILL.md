@@ -1,7 +1,7 @@
 ---
 name: agentezap-agenda-e-delivery
 description: Consulta e gerencia agendamentos, catálogo de produtos e pedidos do Delivery no AgenteZap via MCP.
-version: "1.0.0"
+version: "1.0.3"
 homepage: "https://agentezap.online/mcp-whatsapp"
 ---
 
@@ -11,16 +11,17 @@ Use esta Skill para operar rotina diária de serviços (clínica, barbearia, sal
 
 ## Agenda
 
-1. Consulte compromissos do período com `list_appointments`.
+1. Consulte compromissos do período com `list_appointments` e configurações (horários por dia da semana, fuso horário, Google Agenda, lembretes) com `get_scheduling_config` / `update_scheduling_config`.
 2. Antes de marcar qualquer horário, chame `get_available_slots` para a data desejada.
 3. Só chame `create_appointment` em horário confirmado como livre e com nome + telefone do cliente.
 4. Para cancelamento, confirme antes com o usuário e registre o motivo em `cancel_appointment`.
 
-## Catálogo e Delivery
+## Catálogo, Delivery 3.0 e Caixa
 
-1. Consulte preços, estoque e descrições em `list_products`.
-2. Acompanhe pedidos do dia em `list_delivery_orders` e detalhes em `get_delivery_order`.
-3. Entregue resumos em tabela limpa com: número do pedido/horário, cliente, status, valor e pendências.
+1. Consulte preços/estoque em `list_products`, crie ou edite itens com `upsert_product` e marque **Disponível / Esgotado** em 1 clique com `toggle_delivery_item_availability`.
+2. Acompanhe pedidos do dia em `list_delivery_orders`, detalhes em `get_delivery_order` e atualize status ou ritmo de pico (`normal` / `busy` / `peak`) com `update_delivery_order_status`.
+3. Consulte o **Fluxo de Caixa** (Agenda e Delivery) com `get_cashflow_summary`.
+4. Entregue resumos em tabela limpa com: número do pedido/horário, cliente, status, valor e pendências.
 
 ## Começar grátis sem sair do chat (só o WhatsApp com DDD)
 

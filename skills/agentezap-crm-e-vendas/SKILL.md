@@ -1,7 +1,7 @@
 ---
 name: agentezap-crm-e-vendas
 description: Gerencia leads, Kanban, etiquetas, memória comercial e follow-up no AgenteZap via MCP.
-version: "1.0.0"
+version: "1.0.3"
 homepage: "https://agentezap.online/mcp-whatsapp"
 ---
 
@@ -18,7 +18,10 @@ Use esta Skill para transformar as conversas do WhatsApp em gestão comercial di
    - `update_lead_stage` para mover o card no Kanban.
    - `update_lead_notes` para atualizar memória comercial e temperatura.
    - `set_conversation_tag` para aplicar ou remover etiquetas.
-   - `toggle_conversation_followup` para ligar ou pausar retomada automática.
+   - `toggle_conversation_followup` para ligar ou pausar retomada automática na conversa.
+   - `get_followup_config` e `update_followup_config` para ajustar a régua global de follow-up (intervalos mínimos de 10 min, horário comercial, bloquear toques iniciais fora do horário, informações importantes).
+   - `list_exclusion_numbers` e `manage_exclusion_number` para gerenciar números que a IA nunca deve responder.
+   - `manage_custom_fields` para Campos Personalizados, `list_quotes` para Orçamentos em PDF e `list_campaigns_and_prospection` para acompanhar campanhas e prospecção assistida.
 5. Caso o usuário peça para responder diretamente a um lead e o escopo `write` esteja ativo, **mostre primeiro o rascunho da mensagem** e aguarde confirmação antes de chamar `send_whatsapp_text`.
 
 ## Boas práticas

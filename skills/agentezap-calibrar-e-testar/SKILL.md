@@ -1,7 +1,7 @@
 ---
 name: agentezap-calibrar-e-testar
 description: Calibra instruções do atendente AgenteZap com histórico de versões, testes IA Cliente vs IA Agente e rollback seguro.
-version: "1.0.0"
+version: "1.0.3"
 homepage: "https://agentezap.online/mcp-whatsapp"
 ---
 
@@ -13,6 +13,9 @@ Use esta Skill sempre que o usuário quiser melhorar respostas, corrigir um erro
 
 1. **Ler antes de editar:** chame `list_agents`, `get_agent_config` e `list_prompt_versions`.
    - Leia também 5–10 conversas reais relacionadas ao problema com `list_conversations` e `get_conversation_messages`.
+   - Para **múltiplos agentes por canal** (WhatsApp, Instagram Direct, Facebook Messenger), use `create_channel_agent`, `update_channel_agent` e `bind_agent_to_channel`.
+   - Para **proteções e configurações** de `/atendente` (delay, pausa manual, silêncio fora do horário, ignorar contatos salvos, só responder contatos com sigla, recusar ligações, marcar como não lida, palavra-chave para religar IA, frases de gatilho), use `update_agent_settings`.
+   - Para **Fluxo 2.0** use `list_flows`, `get_flow_definition` e `save_flow_definition`. Para **Áudio IA** use `get_audio_config` / `update_audio_config`. Para **Resumo Diário do Dono** use `get_daily_summary_config` / `update_daily_summary_config`.
 2. **Propor mudança mínima:** explique ao usuário exatamente o que vai adicionar, corrigir ou remover — preservando regras que já funcionam.
 3. **Testar OBRIGATORIAMENTE antes de publicar (trava do servidor):**
    - O servidor MCP **bloqueia `save_prompt_version` (`test_required_before_save`)** se você não tiver rodado pelo menos 1 teste nos últimos 30 minutos.

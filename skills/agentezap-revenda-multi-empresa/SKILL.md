@@ -1,7 +1,7 @@
 ---
 name: agentezap-revenda-multi-empresa
 description: Visão consolidada e acompanhamento de contas de clientes para agências e revendedores White Label no AgenteZap.
-version: "1.0.3"
+version: "1.0.4"
 homepage: "https://agentezap.online/mcp-whatsapp"
 ---
 
@@ -18,7 +18,8 @@ Use esta Skill quando uma agência ou revendedor White Label quiser acompanhar t
    - **OBRIGATÓRIO testar antes de salvar:** rode `reseller_simulate_client_reply` (1 turno rápido) ou `reseller_start_client_ai_vs_ai_test` (teste completo IA Cliente vs IA Agente, consultando `get_mcp_job_status`) passando o novo rascunho em `overridePrompt`.
    - Após validar, salve com backup automático via `reseller_save_client_prompt_version`.
    - Se precisar voltar atrás em 1 segundo, use `reseller_restore_client_prompt_version`.
-4. Monte relatórios executivos ordenados por prioridade (canais desconectados primeiro, depois ajustes de atendimento).
+4. **Configurar todos os módulos do cliente da revenda (passando `clientUserId`):** `update_agent_settings`, `create_channel_agent`, `update_channel_agent`, `bind_agent_to_channel` (WhatsApp, Instagram Direct e Facebook Messenger), `list_flows`, `get_flow_definition`, `save_flow_definition`, `update_followup_config`, `manage_exclusion_number`, `update_daily_summary_config`, `update_audio_config`, `update_scheduling_config`, `upsert_product`, `toggle_delivery_item_availability`, `update_delivery_order_status`, `list_quotes`, `get_cashflow_summary`, `list_sectors_and_team`, `manage_custom_fields`, `list_status_and_social_posts` e `list_campaigns_and_prospection`.
+5. Monte relatórios executivos ordenados por prioridade (canais desconectados primeiro, depois ajustes de atendimento).
 
 ## Sigilo comercial
 
